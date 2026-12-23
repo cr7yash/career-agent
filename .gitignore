@@ -1,0 +1,57 @@
+# Credentials & secrets: NEVER commit
+auth.json
+auth.lock
+.env
+.env.*
+mcp-tokens/
+vault/
+pairing/
+platforms/
+
+# Runtime databases & state
+state.db*
+hermes_state.db
+response_store.db*
+projects.db
+gateway.pid
+gateway.lock
+gateway_state.json
+processes.json*
+active_profile
+.update_check
+context_length_cache.yaml*
+*_cache.json*
+*.etag
+
+# User data: NEVER commit
+memories/
+sessions/
+logs/
+plans/
+workspace/
+home/
+pastes/
+pending/
+terminal-sessions/
+state/
+state-snapshots/
+telemetry/
+
+# Caches & generated artifacts
+image_cache/
+audio_cache/
+document_cache/
+browser_screenshots/
+cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Backups
+backups/
+checkpoints/
+
+# Distribution-authored scheduler/skills state only
+cron/*
+!cron/jobs.json
+skills/.*

@@ -1,0 +1,12 @@
+name: career-agent
+version: 1.0.0
+description: "Job-search partner: screens postings (incl. visa sponsorship), ranks what to apply to, tailors honest XYZ resumes and application answers, and tracks everything locally or in Notion."
+hermes_requires: ">=0.12.0"
+author: "Yash Srivastava"
+license: "MIT"
+
+env_requires:
+  - name: ANTHROPIC_API_KEY
+    description: "Model access. Optional: any provider works; run `career-agent model` to pick one instead."
+    required: false
+    default: ""
